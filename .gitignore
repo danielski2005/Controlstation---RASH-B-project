@@ -1,0 +1,17 @@
+# Binärer och kompilerade filer (Hårdvara skapar dessa varje sekund)
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.su
+
+# Lokala inställningar för utvecklingsmiljön (IDE)
+*.user
+*.bak
+.MDK/
